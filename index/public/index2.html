@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <link rel="stylesheet" href="css/chat.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>班主任智能体</title>
+  </head>
+  <body>
+    <button class="nav-btn" onclick="location.href = 'index.html'">
+      切换到多智能体
+    </button>
+
+    <div class="chat-container">
+      <div class="chat-header">
+        <h1>班主任智能体</h1>
+      </div>
+      <div class="chat-messages" id="chatMessages"></div>
+      <div id="status" class="status">系统就绪：开始对话</div>
+
+      <div class="input-area">
+        <div class="input-wrapper">
+          <input
+            type="text"
+            id="userInput"
+            placeholder="请输入您的问题..."
+            autocomplete="off"
+          />
+        </div>
+        <button onclick="sendMessage()" id="sendBtn">发送</button>
+      </div>
+    </div>
+    <script src="js/chat.js"></script>
+  </body>
+</html>

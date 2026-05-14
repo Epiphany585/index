@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <link rel="stylesheet" href="css/chat.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>综合智能体</title>
+  </head>
+  <body>
+    <button class="nav-btn" onclick="location.href = 'index2.html'">
+      切换到班主任智能体
+    </button>
+    <div class="chat-container">
+      <div class="chat-header">
+        <h1>Coze智能助手</h1>
+      </div>
+      <div class="chat-messages" id="chatMessages"></div>
+      <div id="status" class="status">系统就绪：请选择智能体并开始对话</div>
+
+      <div class="agent-selector" id="agentSelector">
+        <div
+          class="agent-btn"
+          data-bot-id="7603606201439764489"
+          data-agent-name="杜甫智能体"
+          data-voice-id="7468518920446656550"
+        >
+          杜甫智能体
+        </div>
+        <div
+          class="agent-btn"
+          data-bot-id="7623423031314530340"
+          data-agent-name="苏轼智能体"
+          data-voice-id="7468518920446656550"
+        >
+          苏轼智能体
+        </div>
+        <div
+          class="agent-btn"
+          data-bot-id="7604811990863249446"
+          data-agent-name="历史学家智能体"
+          data-voice-id="7468512265151725595"
+        >
+          历史学家智能体
+        </div>
+        <div
+          class="agent-btn"
+          data-bot-id="7617692627475644452"
+          data-agent-name="协作智能体"
+          data-voice-id="7426720361733144585"
+        >
+          协作智能体
+        </div>
+        <div
+          class="agent-btn"
+          data-bot-id="7609563929899712527"
+          data-agent-name="跨学科智能体"
+          data-voice-id="7426725529589661723"
+        >
+          跨学科智能体
+        </div>
+        <div
+          class="agent-btn"
+          data-bot-id="7617689743337717787"
+          data-agent-name="诗境图生智能体"
+          data-voice-id="7426720361733193737"
+        >
+          诗境图生智能体
+        </div>
+      </div>
+
+      <div class="input-area">
+        <div class="input-wrapper">
+          <input
+            type="text"
+            id="userInput"
+            placeholder="请输入您的问题..."
+            autocomplete="off"
+          />
+        </div>
+        <button onclick="sendMessage()" id="sendBtn">发送</button>
+      </div>
+    </div>
+    <script src="js/chat.js"></script>
+  </body>
+</html>
